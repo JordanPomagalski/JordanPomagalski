@@ -1,4 +1,6 @@
-## Hi there 👋
+Hello! 🙋‍♂️ My name's Jordan and I'm based in the Wirral, UK.
+
+I'm an aspiring data analyst and am currently building on my skills with industry-standard programs and services such as Excel, Tableau, Power BI, SQL, Azure, and Python.
 
 <!--
 **JordanPomagalski/JordanPomagalski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
